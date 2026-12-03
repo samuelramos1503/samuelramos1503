@@ -13,11 +13,22 @@ Estudante de **Análise e Desenvolvimento de Sistemas** na **Faculdade IMES** (G
 
 ### Tecnologias & Ferramentas
 
-| Área | Stack Principal |
-| :--- | :--- |
-| **Automação & Dados** | ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=58a6ff) ![Playwright](https://img.shields.io/badge/Playwright-161b22?style=flat-square&logo=playwright&logoColor=58a6ff) ![SQLite](https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=58a6ff) ![RapidOCR](https://img.shields.io/badge/RapidOCR_%2F_PDF-161b22?style=flat-square) ![Regex](https://img.shields.io/badge/Regex-161b22?style=flat-square) ![XML](https://img.shields.io/badge/XML_%2F_DOCX-161b22?style=flat-square) |
-| **APIs & Integrações** | ![REST APIs](https://img.shields.io/badge/APIs_REST-161b22?style=flat-square&logo=fastapi&logoColor=58a6ff) ![Moodle API](https://img.shields.io/badge/Moodle_Web_Services-161b22?style=flat-square&logo=moodle&logoColor=58a6ff) ![Google Drive API](https://img.shields.io/badge/Google_Drive_API-161b22?style=flat-square&logo=googledrive&logoColor=58a6ff) ![Google Sheets API](https://img.shields.io/badge/Google_Sheets_API-161b22?style=flat-square&logo=googlesheets&logoColor=58a6ff) ![SMTP](https://img.shields.io/badge/SMTP-161b22?style=flat-square) |
-| **Web & Versionamento** | ![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=58a6ff) ![CSS3](https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css3&logoColor=58a6ff) ![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-161b22?style=flat-square&logo=javascript&logoColor=58a6ff) ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=58a6ff) ![Git](https://img.shields.io/badge/Git_%26_GitHub-161b22?style=flat-square&logo=git&logoColor=58a6ff) |
+<p align="left">
+  <img src="./assets/icons/python.svg" width="42" height="42" alt="Python" title="Python" />&nbsp;&nbsp;
+  <img src="./assets/icons/playwright.svg" width="42" height="42" alt="Playwright" title="Playwright" />&nbsp;&nbsp;
+  <img src="./assets/icons/sqlite.svg" width="42" height="42" alt="SQLite" title="SQLite" />&nbsp;&nbsp;
+  <img src="./assets/icons/rest-api.svg" width="42" height="42" alt="APIs REST" title="APIs REST" />&nbsp;&nbsp;
+  <img src="./assets/icons/html5.svg" width="42" height="42" alt="HTML5" title="HTML5" />&nbsp;&nbsp;
+  <img src="./assets/icons/css3.svg" width="42" height="42" alt="CSS3" title="CSS3" />&nbsp;&nbsp;
+  <img src="./assets/icons/javascript.svg" width="42" height="42" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+  <img src="./assets/icons/nodejs.svg" width="42" height="42" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
+  <img src="./assets/icons/git.svg" width="42" height="42" alt="Git" title="Git" />&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/github-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/icons/github-light.svg">
+    <img src="./assets/icons/github-dark.svg" width="42" height="42" alt="GitHub" title="GitHub" />
+  </picture>
+</p>
 
 ---
 
