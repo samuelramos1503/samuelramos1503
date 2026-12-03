@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/top-header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/top-header-light.svg">
+  <img alt="Cabeçalho Samuel Ramos — Web, RPA e APIs" src="./assets/top-header-dark.svg" width="100%">
+</picture>
+
 ## Olá, eu sou o Samuel Ramos
 
 **Desenvolvimento Web, Automação de Processos (RPA) & Integração de Sistemas em Python.**  
