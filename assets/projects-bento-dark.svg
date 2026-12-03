@@ -1,0 +1,214 @@
+<svg fill="none" viewBox="0 0 880 730" width="880" height="730" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>
+        * {
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+        }
+        .grid {
+          width: 880px;
+          height: 730px;
+          display: grid;
+          grid-template-columns: repeat(2, 1fr);
+          grid-template-rows: repeat(3, 1fr);
+          gap: 16px;
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        }
+        .card {
+          background: linear-gradient(160deg, #161b22 0%, #0d1117 100%);
+          border: 1px solid #30363d;
+          border-radius: 12px;
+          padding: 20px 22px;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          position: relative;
+          overflow: hidden;
+        }
+        .card::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          height: 2px;
+          background: linear-gradient(90deg, #1f6feb, rgba(88, 166, 255, 0.15));
+        }
+        .card-head {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          margin-bottom: 10px;
+        }
+        .num {
+          font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+          font-size: 11.5px;
+          font-weight: 700;
+          color: #58a6ff;
+          background: rgba(56, 139, 253, 0.14);
+          border: 1px solid rgba(56, 139, 253, 0.35);
+          padding: 2px 8px;
+          border-radius: 6px;
+        }
+        .cat {
+          font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+          font-size: 10.5px;
+          font-weight: 600;
+          letter-spacing: 0.6px;
+          text-transform: uppercase;
+          color: #8b949e;
+        }
+        .title {
+          font-size: 15.5px;
+          font-weight: 700;
+          color: #f0f6fc;
+          line-height: 1.3;
+          margin-bottom: 8px;
+        }
+        .desc {
+          font-size: 12.8px;
+          color: #b1bac4;
+          line-height: 1.56;
+        }
+        .desc strong {
+          color: #e6edf3;
+          font-weight: 600;
+        }
+        .tags {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 6px;
+          padding-top: 12px;
+          margin-top: 12px;
+          border-top: 1px solid #21262d;
+        }
+        .tag {
+          font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+          font-size: 11px;
+          color: #c9d1d9;
+          background: #21262d;
+          border: 1px solid #30363d;
+          padding: 2px 8px;
+          border-radius: 999px;
+        }
+      </style>
+
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-head">
+              <span class="num">01</span>
+              <span class="cat">Integração &amp; Controle de Acessos</span>
+            </div>
+            <div class="title">Suspensão e Reativação de Disciplinas</div>
+            <p class="desc">
+              Sistema que cruza pendências no <strong>sistema acadêmico</strong> com a entrega de arquivos no <strong>repositório digital de documentos (GED)</strong>, suspendendo ou reativando matérias automaticamente no <strong>Ambiente Virtual de Aprendizagem (AVA)</strong> via API.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">APIs REST</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">SMTP</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-head">
+              <span class="num">02</span>
+              <span class="cat">Automação RPA &amp; Ensino Virtual</span>
+            </div>
+            <div class="title">Robô de Gestão de Dependências</div>
+            <p class="desc">
+              Automação que conecta o <strong>sistema acadêmico</strong> diretamente ao <strong>Ambiente Virtual de Aprendizagem (AVA)</strong>, realizando a criação de salas virtuais, matrículas em lote e migração de questionários e provas das turmas.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Playwright</span>
+            <span class="tag">APIs REST</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-head">
+              <span class="num">03</span>
+              <span class="cat">Mensageria em Lote &amp; Auditoria</span>
+            </div>
+            <div class="title">Régua Automatizada de Cobrança Documental</div>
+            <p class="desc">
+              Sistema feito para verificar e alertar cada aluno sobre sua documentação. Integra relatórios do <strong>sistema acadêmico</strong> à API do <strong>Google Drive</strong> e envia e-mails em lote a cada 10 dias (até 3 ciclos), controlando tudo via <strong>SQLite</strong>.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Google Drive API</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">SMTP</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-head">
+              <span class="num">04</span>
+              <span class="cat">Leitura Óptica &amp; Regras Acadêmicas</span>
+            </div>
+            <div class="title">Análise de Horas Complementares com OCR</div>
+            <p class="desc">
+              Ferramenta desenvolvida para conferir certificados em PDF e imagem usando extração textual e <strong>leitura óptica (OCR)</strong>, validando titularidade, datas, carga horária e duplicidades para organizar o parecer técnico.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">RapidOCR</span>
+            <span class="tag">Playwright</span>
+            <span class="tag">Drive API</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-head">
+              <span class="num">05</span>
+              <span class="cat">Processamento Documental em Lote</span>
+            </div>
+            <div class="title">Geração em Lote de Históricos Acadêmicos</div>
+            <p class="desc">
+              Automação criada para coletar dados cadastrais, disciplinas, notas e períodos no <strong>sistema acadêmico</strong>, preenchendo modelos padronizados no Word por curso com conversão automatizada em lote para PDF.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Playwright</span>
+            <span class="tag">python-docx</span>
+            <span class="tag">Word / PDF</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-head">
+              <span class="num">06</span>
+              <span class="cat">Extração Estruturada &amp; Planilhas</span>
+            </div>
+            <div class="title">Controle de Diplomas Registrados via XML</div>
+            <p class="desc">
+              Rotina desenvolvida para processar remessas em <strong>XML</strong> de diplomas registrados, padronizar datas e códigos MEC, aplicar mascaramento de CPF (LGPD) e atualizar planilhas online via API sem duplicidades.
+            </p>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">XML</span>
+            <span class="tag">Google Sheets API</span>
+            <span class="tag">LGPD</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </foreignObject>
+</svg>
