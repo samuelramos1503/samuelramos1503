@@ -41,9 +41,9 @@ Estudante de **Análise e Desenvolvimento de Sistemas** na **Faculdade IMES** (G
 ### Automação de Processos & Integrações
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg">
-  <img alt="Arquitetura geral das automações em Python" src="./assets/pipeline-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/arquitetura-fluxo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/arquitetura-fluxo-light.svg">
+  <img alt="Arquitetura geral das automações em Python" src="./assets/arquitetura-fluxo-dark.svg" width="100%">
 </picture>
 
 <br/><br/>
