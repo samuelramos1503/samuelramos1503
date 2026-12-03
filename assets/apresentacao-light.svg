@@ -1,0 +1,116 @@
+<svg fill="none" viewBox="0 0 880 238" width="880" height="238" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>
+        * {
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+        }
+        .hero {
+          width: 880px;
+          height: 238px;
+          border-radius: 14px;
+          border: 1px solid #d0d7de;
+          background-color: #f6f8fa;
+          background-image:
+            radial-gradient(circle at 90% 15%, rgba(9, 105, 218, 0.1), transparent 45%),
+            linear-gradient(rgba(31, 35, 40, 0.03) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(31, 35, 40, 0.03) 1px, transparent 1px);
+          background-size: 100% 100%, 28px 28px, 28px 28px;
+          padding: 28px 34px;
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          position: relative;
+          overflow: hidden;
+        }
+        .hero::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          height: 2.5px;
+          background: linear-gradient(90deg, #0969da 0%, #54aeff 45%, transparent 100%);
+        }
+        .eyebrow {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          width: fit-content;
+          padding: 4px 12px;
+          border-radius: 999px;
+          background: rgba(9, 105, 218, 0.08);
+          border: 1px solid rgba(9, 105, 218, 0.24);
+          font-size: 11.5px;
+          font-weight: 600;
+          color: #0969da;
+          letter-spacing: 0.2px;
+        }
+        .dot {
+          width: 6.5px;
+          height: 6.5px;
+          border-radius: 50%;
+          background: #0969da;
+        }
+        h1 {
+          font-size: 29px;
+          font-weight: 800;
+          color: #1f2328;
+          letter-spacing: -0.6px;
+          line-height: 1.2;
+          margin-top: 8px;
+        }
+        .tagline-box {
+          border-left: 3px solid #0969da;
+          padding-left: 14px;
+          margin-top: 10px;
+        }
+        .tagline-main {
+          font-size: 15.5px;
+          font-weight: 700;
+          color: #1f2328;
+          line-height: 1.38;
+        }
+        .tagline-sub {
+          font-size: 13.2px;
+          color: #57606a;
+          margin-top: 2px;
+          line-height: 1.45;
+        }
+        .bio {
+          font-size: 13px;
+          color: #424a53;
+          line-height: 1.55;
+          padding-top: 12px;
+          margin-top: 10px;
+          border-top: 1px solid #d8dee4;
+        }
+        .bio strong {
+          color: #1f2328;
+          font-weight: 600;
+        }
+      </style>
+
+      <div class="hero">
+        <div>
+          <div class="eyebrow">
+            <span class="dot"></span>
+            <span>Análise e Desenvolvimento de Sistemas · Governador Valadares, MG</span>
+          </div>
+          <h1>Olá, eu sou o Samuel Ramos</h1>
+          <div class="tagline-box">
+            <div class="tagline-main">Desenvolvimento Web, Automação de Processos (RPA) &amp; Integração de Sistemas em Python.</div>
+            <div class="tagline-sub">Construo fluxos automatizados, integrações via APIs REST/OCR e interfaces responsivas focadas em eficiência real.</div>
+          </div>
+        </div>
+
+        <p class="bio">
+          Estudante na <strong>Faculdade IMES</strong>, atuando na prática com automações em Python que integram sistemas acadêmicos, validação documental e ambientes virtuais de ensino, além do desenvolvimento de sites e portais web sob medida.
+        </p>
+      </div>
+    </div>
+  </foreignObject>
+</svg>

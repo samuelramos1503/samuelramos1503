@@ -1,15 +1,10 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/top-header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/top-header-light.svg">
-  <img alt="Cabeçalho Samuel Ramos — Web, RPA e APIs" src="./assets/top-header-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/apresentacao-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/apresentacao-light.svg">
+  <img alt="Olá, eu sou o Samuel Ramos — Desenvolvimento Web, Automação de Processos e Integrações em Python" src="./assets/apresentacao-dark.svg" width="100%">
 </picture>
 
-## Olá, eu sou o Samuel Ramos
-
-**Desenvolvimento Web, Automação de Processos (RPA) & Integração de Sistemas em Python.**  
-Construo fluxos automatizados, integrações via APIs REST/OCR e interfaces responsivas focadas em eficiência real.
-
-Estudante de **Análise e Desenvolvimento de Sistemas** na **Faculdade IMES** (Governador Valadares, MG), atuando na prática com automações em Python que integram sistemas acadêmicos, validação documental e ambientes virtuais de ensino, além do desenvolvimento de sites e portais web sob medida.
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-ramos-dionisio-6943a6420/)
 [![E-mail](https://img.shields.io/badge/ramosbrgv1%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramosbrgv1@gmail.com)
@@ -38,15 +33,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas** na **Faculdade IMES** (G
 
 ---
 
-### Automação de Processos & Integrações
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/arquitetura-fluxo-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/arquitetura-fluxo-light.svg">
-  <img alt="Arquitetura geral das automações em Python" src="./assets/arquitetura-fluxo-dark.svg" width="100%">
-</picture>
-
-<br/><br/>
+### Projetos de Automação & Integrações
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-bento-dark.svg">
