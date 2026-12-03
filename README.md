@@ -5,7 +5,7 @@
 Desenvolvimento Web, Automação de Processos (RPA) & Integrações Python · Governador Valadares, MG  
 Estudante de Análise e Desenvolvimento de Sistemas (Faculdade IMES)
 
-[![Portfólio](https://img.shields.io/badge/%E2%96%B2_Portf%C3%B3lio-101314?style=for-the-badge)](https://samlinks.page-online.workers.dev)
+[![Portfólio](https://img.shields.io/badge/%E2%96%B2_Portf%C3%B3lio-101314?style=for-the-badge)](https://samlinks2.page-online.workers.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-ramos-dionisio-6943a6420/)
 [![E-mail](https://img.shields.io/badge/ramosbrgv1%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramosbrgv1@gmail.com)
 [![Baixar Currículo](https://img.shields.io/badge/Baixar_Curr%C3%ADculo_(PDF)-24292F?style=for-the-badge&logo=googledocs&logoColor=white)](https://github.com/samuelramos1503/samuelramos1503/raw/main/assets/curriculo-samuel-ramos.pdf?download=true)
@@ -18,7 +18,7 @@ Estudante de Análise e Desenvolvimento de Sistemas (Faculdade IMES)
 
 Atuo na prática desenvolvendo automações em **Python** na **Faculdade IMES**, integrando sistemas acadêmicos, validação documental e ambientes virtuais de ensino, além de criar sites e portais web sob medida.
 
-- 🔎 Buscando oportunidades em **Desenvolvimento Web, Automação de Processos (RPA) e Integrações**
+- 🔎 Buscando oportunidades **Engenheiro de Software Júnior, Desenvolvedor Full Stack Júnior**
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas** na Faculdade IMES (Governador Valadares, MG)
 
 ---
